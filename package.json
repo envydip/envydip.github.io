@@ -1,0 +1,12 @@
+{
+  "name": "envydip.github.io",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "jsonresume-theme-engineering": "0.8.70",
+    "jsonresume-theme-wintermuted": "0.1.11"
+  }
+}

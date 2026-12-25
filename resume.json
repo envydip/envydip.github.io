@@ -1,0 +1,98 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.2.1/schema.json",
+  "basics": {
+    "name": "Navdeep Singh Dhillon",
+    "label": "Systems Development Engineer · AWS Hardware Engineering",
+    "email": "nsingh961@gmail.com",
+    "phone": "+1-347-671-2883",
+    "url": "https://envydip.github.io",
+    "summary": "Systems engineer with 5+ years at Amazon specializing in hardware performance validation, server platform bring-up, and scalable lab infrastructure — taking AWS platforms from silicon to production.",
+    "location": {
+      "region": "US / India"
+    },
+    "profiles": [
+      {
+        "network": "GitHub",
+        "username": "envydip",
+        "url": "https://github.com/envydip"
+      }
+    ],
+    "workAuthorization": "US & India"
+  },
+  "work": [
+    {
+      "name": "Amazon Web Services",
+      "position": "Systems Development Engineer",
+      "description": "Hardware Engineering",
+      "startDate": "2019-10",
+      "highlights": [
+        "Design and execute performance validation frameworks for **10+ AWS server platforms** using SPECint, stress-ng, iperf3, FIO, and STREAM across **thousands of nodes**.",
+        "Key role in launching **3+ CMR platforms**, achieving **15–20% throughput improvements** over prior generations through rigorous comparative validation.",
+        "Tuned NUMA configurations, boosting workload throughput by **~25%** across CPU and memory subsystems in production infrastructure.",
+        "Developed Amazon-specific Fan Speed Control stressors, catching **30+ thermal defects** pre-production.",
+        "Validated **5+ EC2 accelerator platforms** (PCIe signal integrity, lane margining, link reliability), reducing bring-up time by **~40%**.",
+        "Architected real-time thermal telemetry monitoring **50+ component types**, improving platform energy efficiency by **~18%** via SPECint + STREAM integration.",
+        "Automated PCB design reviews with AI-driven anomaly detection: **~50% faster** review cycles and **35% higher** first-pass success rate.",
+        "Mentored junior engineers; drove alignment across hardware, software, and manufacturing teams."
+      ],
+      "keywords": ["Server Performance", "Thermal Monitoring", "PCIe", "NUMA", "Accelerator Bring-up", "AI Automation"]
+    },
+    {
+      "name": "Amazon",
+      "position": "Systems Development Engineer",
+      "description": "Device Lab Infrastructure & Automation",
+      "startDate": "2019-10",
+      "highlights": [
+        "Designed and scaled lab infrastructure managing **500+ mobile devices** and **100+ hosts** in Seattle, Beijing, and Chennai.",
+        "Engineered EC2 hardware performance analysis using SPECint and SPECjbb across **200+ instance types** for data-driven hardware tuning.",
+        "Built firmware validation pipelines automating **50+ releases/year**, cutting regression check time by **~70%**.",
+        "Built real-time ETL pipelines covering **600+ hosts and devices**, cutting time-to-insight from hours to **<5 minutes**.",
+        "Wrote auto-healing recovery automation in Jenkins, cutting device downtime by **60%**.",
+        "Led seller tax data migration to real-time APIs for **1M+ global sellers**, improving accuracy by **~30%** and cutting audit prep by **2 days**."
+      ],
+      "keywords": ["Jenkins", "ETL Pipelines", "Auto-healing", "Firmware Validation", "Android / iOS / Fire OS"]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Institute of Professional Studies, Indore (RGPV University)",
+      "studyType": "B.E.",
+      "area": "Computer Science",
+      "startDate": "2011",
+      "endDate": "2015",
+      "score": "80.5%"
+    }
+  ],
+  "awards": [
+    {
+      "title": "Guardian of Customer Trust (×2)",
+      "awarder": "Amazon",
+      "summary": "Excellence in infrastructure availability during peak testing cycles."
+    },
+    {
+      "title": "Spot Award",
+      "awarder": "Amdocs",
+      "summary": "Critical production fixes delivered under pressure."
+    },
+    {
+      "title": "Rewards & Recognition",
+      "awarder": "Amdocs",
+      "summary": "Exceptional support in production environments."
+    }
+  ],
+  "skills": [
+    { "name": "Languages", "keywords": ["Java", "Python", "Bash", "Go", "Groovy", "Lua"] },
+    { "name": "HW Validation", "keywords": ["SPECint", "SPECjbb", "stress-ng", "FIO", "iperf3", "STREAM", "NVLink", "PCIe", "NUMA"] },
+    { "name": "Cloud & Tools", "keywords": ["AWS EC2", "S3", "CloudWatch", "SSM", "Jenkins", "Git", "QuickSight"] },
+    { "name": "Data & ETL", "keywords": ["SQL", "ETL Pipelines", "AWS Glue", "API Integration"] },
+    { "name": "Monitoring", "keywords": ["Splunk", "Kibana", "AppDynamics"] }
+  ],
+  "languages": [
+    { "language": "English" },
+    { "language": "Hindi" }
+  ],
+  "meta": {
+    "version": "v1.2.1",
+    "lastModified": "2026-12-25"
+  }
+}
